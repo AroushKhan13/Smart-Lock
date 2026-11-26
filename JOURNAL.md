@@ -6,3 +6,9 @@ Experienced some roadblocks while connecting the wires. There was definitely a l
 - **Simulation Link:** https://wokwi.com/projects/481731739270502401
 - **Lapse Video:** https://lapse.hackclub.com/timelapse/ZV2shGLTFAEv
 - **Total time spent:** 0.5h
+
+## Entry 2 – Custom Thumbturn Adapter CAD (Onshape)
+- **What I did:** Measured my door's interior deadbolt thumbturn (60 mm long × 10 mm thick × 25 mm tall, on a 65 mm plate with 25 mm screw spacing) and modeled a custom 3D-printable `Thumbturn Adapter` cup in Onshape with a 61 × 11 mm slot and four 2 mm mounting holes for the MG996R servo horn.
+- **CAD File:** `Thumbturn Adapter.stl`
+- **Lapse Video:** https://lapse.hackclub.com/timelapse/C1yKbaZJlngP
+- **Total time spent:** 1.0h
